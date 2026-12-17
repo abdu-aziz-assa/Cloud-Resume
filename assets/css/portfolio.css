@@ -1,0 +1,74 @@
+/* Portfolio cards + project detail pop-up. Scoped under .pf / #pf-modal so the
+   template's global button and list styles in main.css don't leak in. */
+.pf { --pf-bg: #0a192f; --pf-panel: #112240; --pf-line: #233554; --pf-text: #ccd6f6; --pf-dim: #8892b0; --pf-accent: #64ffda; --pf-ai: #c792ea;
+  max-width: 1120px; margin: 0 auto; text-align: left; }
+.pf-intro { text-align: center; color: var(--pf-dim); margin: -6px auto 28px; max-width: 640px; }
+.pf-group-title { color: var(--pf-text); font-size: 1rem; letter-spacing: .12em; text-transform: uppercase; margin: 36px 0 14px; border: 0; }
+.pf-grid { display: grid; gap: 18px; }
+.pf-grid-featured { grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); }
+.pf-grid-labs { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+
+.pf .pf-card, #pf-modal button { all: unset; box-sizing: border-box; cursor: pointer; }
+.pf .pf-card { display: flex; flex-direction: column; background: var(--pf-panel); border: 1px solid var(--pf-line); border-radius: 12px;
+  overflow: hidden; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.pf .pf-card:hover, .pf .pf-card:focus-visible { transform: translateY(-4px); border-color: var(--pf-accent); box-shadow: 0 10px 30px -12px rgba(2, 12, 27, .9); }
+.pf .pf-card:focus-visible { outline: 2px solid var(--pf-accent); outline-offset: 2px; }
+.pf-thumb { display: block; aspect-ratio: 16 / 9; background: #07111f; overflow: hidden; border-bottom: 1px solid var(--pf-line); }
+.pf-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+.pf-thumb img[src$=".svg"] { object-fit: contain; }
+.pf-card-body { display: flex; flex-direction: column; gap: 8px; padding: 16px 18px 18px; flex: 1; }
+.pf-card-title { color: var(--pf-text); font-weight: 700; font-size: 1.05rem; line-height: 1.3; }
+.pf-card-tagline { color: var(--pf-dim); font-size: .9rem; line-height: 1.5; flex: 1; }
+.pf-more { color: var(--pf-accent); font-size: .85rem; font-weight: 600; margin-top: 4px; }
+.pf-grid-labs .pf-card-tagline { font-size: .85rem; }
+
+.pf-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.pf-tag { font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px;
+  border: 1px solid var(--pf-line); color: var(--pf-dim); }
+.pf-tag-ai { color: var(--pf-ai); border-color: var(--pf-ai); }
+.pf-tag-security { color: var(--pf-accent); border-color: var(--pf-accent); }
+.pf-tag-live { color: #ffd166; border-color: #ffd166; }
+
+/* ---------- pop-up ---------- */
+#pf-modal { position: fixed; inset: 0; z-index: 1000; background: rgba(2, 12, 27, .82); backdrop-filter: blur(4px);
+  display: flex; align-items: flex-start; justify-content: center; padding: 4vh 16px; overflow-y: auto; }
+#pf-modal[hidden] { display: none; }
+body.pf-lock { overflow: hidden; }
+.pf-dialog { position: relative; width: 100%; max-width: 960px; background: #0d1f3a; color: #ccd6f6; border: 1px solid #233554;
+  border-radius: 14px; padding: 28px 28px 24px; text-align: left; box-shadow: 0 30px 80px -20px rgba(0, 0, 0, .8); }
+#pf-modal .pf-close { position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center;
+  font-size: 22px; line-height: 1; color: #ccd6f6; background: #112240; border: 1px solid #233554; }
+#pf-modal .pf-close:hover, #pf-modal .pf-close:focus-visible { border-color: #64ffda; color: #64ffda; }
+.pf-dialog h3 { margin: 0 44px 4px 0; font-size: 1.5rem; color: #e6f1ff; letter-spacing: 0; text-transform: none; }
+.pf-role { color: #64ffda; font-size: .9rem; margin: 0 0 8px; }
+.pf-lead { color: #a8b2d1; margin: 0 0 18px; font-size: 1rem; line-height: 1.55; }
+
+.pf-viewer { margin: 0; background: #07111f; border: 1px solid #233554; border-radius: 10px; overflow: hidden; }
+.pf-viewer img { display: block; width: 100%; max-height: 62vh; object-fit: contain; background: #07111f; }
+.pf-viewer figcaption { padding: 10px 14px; font-size: .88rem; color: #a8b2d1; border-top: 1px solid #233554; line-height: 1.5; }
+.pf-strip { display: flex; gap: 8px; margin-top: 10px; overflow-x: auto; padding-bottom: 4px; }
+#pf-modal .pf-strip-btn { flex: 0 0 auto; width: 104px; height: 64px; border-radius: 6px; overflow: hidden; border: 2px solid #233554; opacity: .65; transition: opacity .15s, border-color .15s; }
+#pf-modal .pf-strip-btn img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+#pf-modal .pf-strip-btn img[src$=".svg"] { object-fit: contain; background: #0b1a30; }
+#pf-modal .pf-strip-btn.is-active, #pf-modal .pf-strip-btn:hover, #pf-modal .pf-strip-btn:focus-visible { opacity: 1; border-color: #64ffda; }
+
+.pf-blocks { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 20px; }
+.pf-block { background: #112240; border: 1px solid #233554; border-radius: 10px; padding: 14px 16px; }
+.pf-block h4 { margin: 0 0 8px; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: #ccd6f6; border: 0; }
+.pf-block.pf-ai h4 { color: #c792ea; }
+.pf-block.pf-sec h4 { color: #64ffda; }
+.pf-block ul { margin: 0; padding-left: 18px; list-style: disc; }
+.pf-block li { margin: 0 0 6px; padding: 0; font-size: .9rem; line-height: 1.5; color: #ccd6f6; }
+.pf-stack { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+.pf-stack span { font-size: .78rem; padding: 4px 10px; border-radius: 999px; background: #112240; border: 1px solid #233554; color: #a8b2d1; }
+.pf-links { margin-top: 16px; display: flex; gap: 10px; flex-wrap: wrap; }
+.pf-links a { color: #0a192f; background: #64ffda; padding: 8px 16px; border-radius: 6px; font-weight: 700; text-decoration: none; border: 0; }
+.pf-links a:hover { background: #8affe5; }
+.pf-note { margin: 14px 0 0; font-size: .82rem; color: #8892b0; font-style: italic; }
+
+@media (max-width: 600px) {
+  .pf-dialog { padding: 22px 16px 18px; }
+  .pf-dialog h3 { font-size: 1.25rem; }
+  .pf-grid-featured { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .pf .pf-card { transition: none; } }

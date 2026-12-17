@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="VPC traffic flow and security architecture diagram">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b7aa6"/></marker></defs>
+<rect width="1200" height="620" rx="18" fill="#0b1a30"/>
+<text x="36" y="52" fill="#e6f1ff" font-size="26" font-weight="700" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">VPC traffic flow and security</text>
+<text x="36" y="80" fill="#8fa6c7" font-size="15" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Route tables, network ACLs, and security groups working together</text>
+<rect x="260" y="120" width="900" height="360" rx="16" fill="none" stroke="#2c4c75" stroke-width="2" stroke-dasharray="8 6"/><text x="280" y="150" fill="#8fa6c7" font-size="14" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">VPC</text>
+<rect x="40" y="230" width="170" height="80" rx="12" fill="#132a4a" stroke="#3d5a80" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="125.0" y="275.0" text-anchor="middle" fill="#e6f1ff" font-size="17" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Internet</text>
+<rect x="290" y="220" width="200" height="100" rx="12" fill="#132a4a" stroke="#2c4c75" stroke-width="2"/>
+<text x="390.0" y="257.0" text-anchor="middle" fill="#e6f1ff" font-size="17" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Route table</text>
+<text x="390.0" y="279.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">where traffic</text>
+<text x="390.0" y="297.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">is allowed to go</text>
+<rect x="560" y="220" width="220" height="100" rx="12" fill="#132a4a" stroke="#64ffda" stroke-width="2"/>
+<text x="670.0" y="257.0" text-anchor="middle" fill="#e6f1ff" font-size="17" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Network ACL</text>
+<text x="670.0" y="279.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">subnet-level firewall</text>
+<text x="670.0" y="297.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">(stateless)</text>
+<rect x="850" y="220" width="280" height="100" rx="12" fill="#132a4a" stroke="#64ffda" stroke-width="2"/>
+<text x="990.0" y="257.0" text-anchor="middle" fill="#e6f1ff" font-size="17" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Security group</text>
+<text x="990.0" y="279.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">instance-level firewall</text>
+<text x="990.0" y="297.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">(stateful)</text>
+<path d="M210,270.0 L290,270.0" fill="none" stroke="#5b7aa6" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M490,270.0 L560,270.0" fill="none" stroke="#5b7aa6" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M780,270.0 L850,270.0" fill="none" stroke="#5b7aa6" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="560" y="350" width="317" height="26" rx="13" fill="#0b1a30" stroke="#64ffda" stroke-width="1.5"/><text x="572" y="367.5" fill="#64ffda" font-size="12.5" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">🔒 Defense in depth: two firewall layers</text>
+<rect x="730" y="576" width="158" height="26" rx="13" fill="#0b1a30" stroke="#64ffda" stroke-width="1.5"/><text x="742" y="593.5" fill="#64ffda" font-size="12.5" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">🔒 Security control</text><rect x="910" y="576" width="26" height="26" rx="6" fill="#132a4a" stroke="#c792ea" stroke-width="2"/><text x="944" y="594" fill="#8fa6c7" font-size="12.5" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">AI / ML component</text><rect x="1070" y="576" width="26" height="26" rx="6" fill="#132a4a" stroke="#3d5a80" stroke-width="2" stroke-dasharray="4 3"/><text x="1104" y="594" fill="#8fa6c7" font-size="12.5" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">External</text>
+</svg>

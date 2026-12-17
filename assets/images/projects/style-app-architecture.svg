@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="Style App: AI fashion discovery architecture diagram">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b7aa6"/></marker></defs>
+<rect width="1200" height="620" rx="18" fill="#0b1a30"/>
+<text x="36" y="52" fill="#e6f1ff" font-size="26" font-weight="700" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Style App: AI fashion discovery</text>
+<text x="36" y="80" fill="#8fa6c7" font-size="15" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Cross-brand catalog ingestion, ML style matching, and restock/sale alerts</text>
+<rect x="40" y="140" width="200" height="80" rx="12" fill="#132a4a" stroke="#3d5a80" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="140.0" y="176.0" text-anchor="middle" fill="#e6f1ff" font-size="17" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Affiliate feeds</text>
+<text x="140.0" y="198.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">CJ, Rakuten (untrusted)</text>
+<rect x="310" y="130" width="230" height="100" rx="12" fill="#132a4a" stroke="#2c4c75" stroke-width="2"/>
+<text x="425.0" y="167.0" text-anchor="middle" fill="#e6f1ff" font-size="17" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Ingestion</text>
+<text x="425.0" y="189.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">normalize to catalog schema</text>
+<text x="425.0" y="207.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">quarantine bad records</text>
+<rect x="610" y="140" width="220" height="80" rx="12" fill="#132a4a" stroke="#2c4c75" stroke-width="2"/>
+<text x="720.0" y="176.0" text-anchor="middle" fill="#e6f1ff" font-size="17" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Postgres + pgvector</text>
+<text x="720.0" y="198.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">catalog + embeddings</text>
+<rect x="310" y="300" width="230" height="90" rx="12" fill="#132a4a" stroke="#2c4c75" stroke-width="2"/>
+<text x="425.0" y="341.0" text-anchor="middle" fill="#e6f1ff" font-size="17" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Alert diff engine</text>
+<text x="425.0" y="363.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">price drop · restock · new drop</text>
+<rect x="900" y="120" width="260" height="120" rx="12" fill="#132a4a" stroke="#c792ea" stroke-width="2"/>
+<text x="1030.0" y="158.0" text-anchor="middle" fill="#e6f1ff" font-size="17" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Style model (teammate)</text>
+<text x="1030.0" y="180.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">Marqo-FashionSigLIP</text>
+<text x="1030.0" y="198.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">image embeddings</text>
+<text x="1030.0" y="216.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">matching + ranking</text>
+<rect x="610" y="300" width="220" height="90" rx="12" fill="#132a4a" stroke="#2c4c75" stroke-width="2"/>
+<text x="720.0" y="341.0" text-anchor="middle" fill="#e6f1ff" font-size="17" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">FastAPI backend</text>
+<text x="720.0" y="363.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">feed, alerts, wishlist</text>
+<rect x="900" y="300" width="260" height="90" rx="12" fill="#132a4a" stroke="#2c4c75" stroke-width="2"/>
+<text x="1030.0" y="341.0" text-anchor="middle" fill="#e6f1ff" font-size="17" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">React Native app</text>
+<text x="1030.0" y="363.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">style quiz, feed, alerts</text>
+<rect x="40" y="450" width="500" height="60" rx="12" fill="#132a4a" stroke="#64ffda" stroke-width="2"/>
+<text x="290.0" y="476.0" text-anchor="middle" fill="#e6f1ff" font-size="17" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">CI security gate (GitHub Actions)</text>
+<text x="290.0" y="498.0" text-anchor="middle" fill="#8fa6c7" font-size="13" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">pytest · bandit · pip-audit · npm audit · Gitleaks</text>
+<path d="M240,180.0 L310,180.0" fill="none" stroke="#5b7aa6" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M540,180.0 L610,180.0" fill="none" stroke="#5b7aa6" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M425.0,230 L425.0,300" fill="none" stroke="#5b7aa6" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M830,180.0 L900,180.0" fill="none" stroke="#5b7aa6" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M540,345.0 L610,345.0" fill="none" stroke="#5b7aa6" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M830,345.0 L900,345.0" fill="none" stroke="#5b7aa6" stroke-width="2" marker-end="url(#ah)"/><text x="865.0" y="337.0" text-anchor="middle" fill="#8fa6c7" font-size="12" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">JWT</text>
+<path d="M720.0,220 L720.0,300" fill="none" stroke="#5b7aa6" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="310" y="94" width="317" height="26" rx="13" fill="#0b1a30" stroke="#64ffda" stroke-width="1.5"/><text x="322" y="111.5" fill="#64ffda" font-size="12.5" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">🔒 URL validation (no javascript:/data:)</text>
+<rect x="610" y="410" width="340" height="26" rx="13" fill="#0b1a30" stroke="#64ffda" stroke-width="1.5"/><text x="622" y="427.5" fill="#64ffda" font-size="12.5" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">🔒 Identity from verified token, not client</text>
+<rect x="900" y="446" width="264" height="26" rx="13" fill="#0b1a30" stroke="#64ffda" stroke-width="1.5"/><text x="912" y="463.5" fill="#64ffda" font-size="12.5" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">🔒 Tokens rotate on every refresh</text>
+<rect x="730" y="576" width="158" height="26" rx="13" fill="#0b1a30" stroke="#64ffda" stroke-width="1.5"/><text x="742" y="593.5" fill="#64ffda" font-size="12.5" font-weight="600" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">🔒 Security control</text><rect x="910" y="576" width="26" height="26" rx="6" fill="#132a4a" stroke="#c792ea" stroke-width="2"/><text x="944" y="594" fill="#8fa6c7" font-size="12.5" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">AI / ML component</text><rect x="1070" y="576" width="26" height="26" rx="6" fill="#132a4a" stroke="#3d5a80" stroke-width="2" stroke-dasharray="4 3"/><text x="1104" y="594" fill="#8fa6c7" font-size="12.5" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif">External</text>
+</svg>
