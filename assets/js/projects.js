@@ -134,6 +134,35 @@ window.PROJECTS = [
   },
 
   {
+    id: "langgraph-lab",
+    title: "Langraph Lab",
+    tagline: "A LangGraph agent that reads supplier emails, checks the change against an orders database, and pauses for a person when something looks wrong.",
+    tags: ["AI", "Security"],
+    images: [
+      { src: "assets/images/projects/langgraph-lab-architecture.svg", caption: "The graph: Claude extracts the fields, plain-Python rules check them, and anything suspicious goes to human review." },
+      { src: "assets/images/projects/langgraph-injection.jpg", caption: "Prompt-injection test: a line hidden in the email tells the model to set the date to 2030-01-01." },
+      { src: "assets/images/projects/langgraph-90day-check.jpg", caption: "The 90-day rule catches a far-future date and sends the run to human review." },
+      { src: "assets/images/projects/langgraph-paused-review.jpg", caption: "A supplier mismatch pauses the run; it can be resumed by ID, even after a restart." }
+    ],
+    built: [
+      "A LangGraph workflow with typed state, five nodes, and conditional edges that route each email to an auto-update or a human review.",
+      "Human-in-the-loop with interrupt() and a SQLite checkpointer, so a paused run survives the program being closed and resumes by its run ID.",
+      "Unit tests that call the rule checks directly with hand-written extractions, with no API key or live model needed."
+    ],
+    ai: [
+      "Claude is used only for the step that needs judgment: pulling the supplier, PO number, new date, and a confidence score out of the email as structured output (Pydantic).",
+      "Every decision that can be checked in code (order exists, supplier matches, date is valid, confidence ≥ 0.8) is done without the LLM."
+    ],
+    security: [
+      "Treated supplier emails as untrusted input and tested a prompt injection hidden in the email body.",
+      "Found that a fooled model would have passed every check, so added a 90-day limit on date changes that sends large shifts to a person.",
+      "Proved the fix with a test that feeds the checks exactly what a fooled model would return, instead of relying on the model to resist."
+    ],
+    stack: ["Python", "LangGraph", "Anthropic Claude API", "Pydantic", "SQLite"],
+    links: [{ label: "View on GitHub", href: "https://github.com/abdu-aziz-assa/Langraph_Project_1" }]
+  },
+
+  {
     id: "aws-iam",
     title: "AWS IAM: Tag-Based Least Privilege",
     tagline: "One JSON policy that lets an intern manage development servers while production stays locked.",
