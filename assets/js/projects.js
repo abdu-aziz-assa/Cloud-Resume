@@ -140,9 +140,14 @@ window.PROJECTS = [
     tags: ["AI", "Security"],
     images: [
       { src: "assets/images/projects/langgraph-lab-architecture.svg", caption: "The graph: Claude extracts the fields, plain-Python rules check them, and anything suspicious goes to human review." },
+      { src: "assets/images/projects/langgraph-orders-before.jpg", caption: "The starting orders table, before any emails are processed." },
+      { src: "assets/images/projects/langgraph-clean-update.jpg", caption: "Email 1: every check passes, so PO-1001 is updated to 2027-02-12 with no person involved." },
+      { src: "assets/images/projects/langgraph-paused-review.jpg", caption: "Email 2: the supplier doesn't match the order, so the run pauses for human review." },
+      { src: "assets/images/projects/langgraph-resumed-after-restart.jpg", caption: "The paused run resumed by its ID from a fresh terminal, then rejected. Nothing was updated." },
+      { src: "assets/images/projects/langgraph-unknown-order.jpg", caption: "Email 3: unknown order and no exact date. Approved anyway; the update matched no rows and changed nothing." },
       { src: "assets/images/projects/langgraph-injection.jpg", caption: "Prompt-injection test: a line hidden in the email tells the model to set the date to 2030-01-01." },
       { src: "assets/images/projects/langgraph-90day-check.jpg", caption: "The 90-day rule catches a far-future date and sends the run to human review." },
-      { src: "assets/images/projects/langgraph-paused-review.jpg", caption: "A supplier mismatch pauses the run; it can be resumed by ID, even after a restart." }
+      { src: "assets/images/projects/langgraph-tests-passing.jpg", caption: "All four rule-check tests passing, including the one that fakes a fooled model." }
     ],
     built: [
       "A LangGraph workflow with typed state, five nodes, and conditional edges that route each email to an auto-update or a human review.",
